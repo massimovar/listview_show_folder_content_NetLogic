@@ -1,0 +1,17 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: PdfFileList
+  Id: g=149eee181102da150f3e8c792b91c157
+  Type: BaseObjectType
+- Name: RuntimeNetLogic1
+  Type: NetLogic
+  Children:
+  - Name: uri
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "C:\\temp"
+  - Name: pdfList
+    Type: BaseDataVariableType
+    DataType: NodeId
+    Value: "/Objects/listview_show_folder_content_NetLogic/Model/PdfFileList"

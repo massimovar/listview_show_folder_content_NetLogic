@@ -1,0 +1,20 @@
+Name: Translations
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [5,2],
+    "Body": [
+     "","en-US",
+     "ApplicationFolder","Application folder",
+     "ProjectFolder","Project folder",
+     "Filename","File name",
+     "Size","Size"
+    ]
+   }
